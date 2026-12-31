@@ -4,446 +4,146 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Herman Scheele</title>
-  <meta name="description" content="Herman Scheele — mathematics student at the University of Oslo working across quantitative finance and AI. Summer intern on NBIM's AI team." />
+  <meta name="description" content="Herman Scheele — mathematics student at the University of Oslo working across quantitative finance and AI. Research Engineer at Ayfie, previously on NBIM's AI team." />
   <meta name="author" content="Herman Scheele" />
-  <meta name="theme-color" content="#f7f5ee" />
 
   <!-- Open Graph (nice previews when the link is shared with recruiters) -->
   <meta property="og:type" content="website" />
   <meta property="og:title" content="Herman Scheele — Mathematics · Quant · AI" />
-  <meta property="og:description" content="Mathematics @ UiO. Summer intern on NBIM's AI team. Building at the intersection of math, quant finance and AI." />
+  <meta property="og:description" content="Mathematics @ UiO. Research Engineer at Ayfie." />
 
   <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png" />
   <link rel="icon" type="image/png" sizes="16x16" href="assets/favicon-16.png" />
   <link rel="icon" href="assets/favicon.ico" sizes="any" />
   <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
 
-  <!-- Fonts -->
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
-
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-  <!-- Living gradient background -->
-  <div class="bg" aria-hidden="true">
-    <span class="blob blob-1"></span>
-    <span class="blob blob-2"></span>
-    <span class="blob blob-3"></span>
-    <span class="blob blob-4"></span>
-  </div>
-  <div class="grain" aria-hidden="true"></div>
-
-  <!-- Navigation -->
-  <header class="nav" id="nav">
-    <div class="nav-inner">
-      <a href="#home" class="brand" aria-label="Home">
-        <span class="brand-mark">Hello!</span>
-      </a>
-      <div class="nav-actions">
-        <a class="icon-btn" href="https://github.com/hermanscheele" target="_blank" rel="noopener" aria-label="GitHub">
-          <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.73.5.5 5.73.5 12a11.5 11.5 0 0 0 7.86 10.92c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.36-3.88-1.36-.53-1.34-1.3-1.7-1.3-1.7-1.06-.72.08-.71.08-.71 1.17.08 1.79 1.2 1.79 1.2 1.04 1.79 2.73 1.27 3.4.97.1-.76.4-1.27.74-1.56-2.56-.29-5.26-1.28-5.26-5.7 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11 11 0 0 1 5.8 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.84 1.19 3.1 0 4.43-2.7 5.4-5.28 5.69.41.36.78 1.05.78 2.12v3.14c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.73 18.27.5 12 .5Z"/></svg>
-        </a>
-        <a class="icon-btn" href="https://www.linkedin.com/in/herman-scheele-14254622a/" target="_blank" rel="noopener" aria-label="LinkedIn">
-          <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.13 1.45-2.13 2.94v5.67H9.35V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.07 2.07 0 1 1 0-4.14 2.07 2.07 0 0 1 0 4.14ZM7.12 20.45H3.56V9h3.56v11.45ZM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0Z"/></svg>
-        </a>
-        <a class="btn btn-sm" href="#contact">HS</a>
-      </div>
-    </div>
+  <header class="top">
+    <h1>Herman Scheele</h1>
+    <nav>
+      <a href="https://github.com/hermanscheele" target="_blank" rel="noopener">GitHub</a>
+      <a href="https://www.linkedin.com/in/herman-scheele-14254622a/" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="mailto:herman.scheele00@gmail.com">Email</a>
+    </nav>
   </header>
 
   <main>
-    <!-- HERO -->
-    <section class="hero" id="home">
-      <div class="hero-grid">
-        <div class="hero-text">
-          <p class="eyebrow reveal"><span class="ping"></span> Oslo, Norway</p>
-          <h1 class="reveal hero-name-sm">Herman Scheele</h1>
-          <div class="hero-edu reveal" aria-label="Education">
-            <div class="edu-item">
-              <span class="edu-label">Bachelor of Science</span>
-              <img class="edu-logo" src="assets/uio_edu.png" alt="University of Oslo" loading="lazy" />
-            </div>
-            <div class="edu-item">
-              <span class="edu-label">Exchange</span>
-              <img class="edu-logo" src="assets/berkeley_logo.png" alt="University of California, Berkeley" loading="lazy" />
-            </div>
-          </div>
-        </div>
+    <div class="intro">
+      <img src="assets/profile_copenhagen.jpg" alt="Herman Scheele" width="604" height="600" />
+      <p>Mathematics at the University of Oslo, with an exchange at UC Berkeley. Based in Oslo, Norway.</p>
+    </div>
 
-        <div class="hero-visual reveal">
-          <div class="avatar">
-            <img src="assets/profile.jpg" alt="Herman Scheele" width="320" height="320"
-                 onerror="this.style.display='none'; this.nextElementSibling.style.display='grid';" />
-            <div class="avatar-fallback" role="img" aria-label="Herman Scheele">HS</div>
+    <section>
+      <h2>Recent</h2>
+      <ul class="list">
+        <li class="beside">
+          <img src="assets/energy-compute-intelligence.jpg" alt="Cover slide: the Earth seen from space at sunrise" width="640" height="360" />
+          <div>
+          <span class="meta">Jan 2027 · pdf</span>
+          <h3><a href="assets/energy-compute-intelligence.pdf" target="_blank" rel="noopener">energy → compute → intelligence</a></h3>
+          <p>Five stocks for the next 10 years. Personal view, not financial advice.</p>
           </div>
-        </div>
-      </div>
+        </li>
+      </ul>
     </section>
 
-    <!-- EXPERIENCE -->
-    <section class="section" id="experience">
-      <header class="section-head reveal">
-        <span class="section-index">01</span>
-        <h2>Work Experience</h2>
-      </header>
-
-      <div class="timeline">
-        <!-- NBIM (featured) -->
-        <article class="xp xp-feature reveal">
-          <div class="xp-side">
-            <img class="xp-logo" src="assets/nbim_logo.svg" alt="NBIM — Norges Bank Investment Management" />
-            <span class="xp-dates">Summer 2026</span>
-          </div>
-          <div class="xp-body">
-            <div class="xp-top">
-              <h3>Summer Intern — AI Team</h3>
-              <span class="xp-org">Norges Bank Investment Management (NBIM)</span>
-            </div>
-            <p>
-              Selected as one of <strong>43 summer interns from ~6,000 applicants</strong> to Norway's
-              sovereign wealth fund. Worked on NBIM's AI team in a group of three, building internal AI-powered software for portfolio managers and analysts.
-            </p>
-            <div class="stat-row">
-              <div class="stat"><span class="stat-num">6,000+</span><span class="stat-label">applicants</span></div>
-              <div class="stat"><span class="stat-num">43</span><span class="stat-label">interns selected</span></div>
-              <div class="stat"><span class="stat-num">3</span><span class="stat-label">person AI team</span></div>
-            </div>
-            <blockquote class="pull-quote">
-              "If I had seen what these interns would work on this summer two years ago, I'd have thought it was complete science fiction."
-              <cite>— Nicolai Tangen, CEO of NBIM</cite>
-            </blockquote>
-            <div class="xp-links">
-              <span class="xp-links-label">Press</span>
-              <a href="https://e24.no/boers-og-finans/i/e7k2qg/studentene-lagde-ai-apper-for-oljefondet-helt-science-fiction" target="_blank" rel="noopener">E24 — "Helt science fiction" ↗</a>
-              <a href="https://www.kode24.no/artikkel/slo-6000-andre-sokere-konkurransen-er-beinhard/269328" target="_blank" rel="noopener">kode24 — "Slo 6000 andre søkere" ↗</a>
-            </div>
-          </div>
-        </article>
-
-        <!-- Firi -->
-        <article class="xp reveal">
-          <div class="xp-side">
-            <img class="xp-logo firi" src="assets/firi_logo.png" alt="Firi" />
-            <span class="xp-dates">Summer 2025</span>
-          </div>
-          <div class="xp-body">
-            <div class="xp-top">
-              <h3>Software Engineering Intern</h3>
-              <span class="xp-org">Firi — Nordic crypto exchange</span>
-            </div>
-            <p>
-              Built an internal tool for spot-checking customers on the platform in a two-person team,
-              owning the backend. Picked up an entirely new language and shipped functionality continuously
-              for an internal team.
-            </p>
-            <div class="fdiagram" role="img" aria-label="Architecture: a TypeScript frontend streams gRPC calls to a Go backend, which turns each request into a SQL query and reads matching customers from a PostgreSQL database.">
-              <span class="fd-cap">What we made</span>
-              <svg viewBox="0 0 720 226" xmlns="http://www.w3.org/2000/svg">
-                <!-- tech logos above each box -->
-                <image class="fd-logo" href="assets/ts_logo.png" x="68" y="8" width="46" height="46"/>
-                <image class="fd-logo" href="assets/go_logo.png" x="332" y="13" width="90" height="34"/>
-                <image class="fd-logo" href="assets/postgres_logo.png" x="586" y="12" width="39" height="40"/>
-                <image class="fd-logo" href="assets/aws_logo.png" x="637" y="17" width="50" height="30"/>
-
-                <g transform="translate(0,32)">
-                  <!-- ===== Frontend (browser window) ===== -->
-                  <rect class="fd-box" x="16" y="34" width="150" height="104" rx="13"/>
-                  <path class="fd-titlebar" d="M16 47 Q16 34 29 34 H153 Q166 34 166 47 V56 H16 Z"/>
-                  <line class="fd-barline" x1="16" y1="56" x2="166" y2="56"/>
-                  <circle class="fd-mac-r" cx="32" cy="45" r="2.7"/>
-                  <circle class="fd-mac-y" cx="41" cy="45" r="2.7"/>
-                  <circle class="fd-mac-g" cx="50" cy="45" r="2.7"/>
-                  <rect class="fd-ui" x="34" y="70" width="114" height="9" rx="4.5"/>
-                  <rect class="fd-ui" x="34" y="88" width="80" height="9" rx="4.5"/>
-                  <rect class="fd-ui" x="34" y="106" width="98" height="9" rx="4.5"/>
-                  <text class="fd-title" x="91" y="166" text-anchor="middle">Frontend</text>
-                  <text class="fd-sub" x="91" y="184" text-anchor="middle">client UI</text>
-
-                  <!-- ===== gRPC connection ===== -->
-                  <text class="fd-elabel" x="227" y="70" text-anchor="middle">gRPC</text>
-                  <line class="fd-conn" x1="166" y1="86" x2="287" y2="86"/>
-
-                  <!-- ===== Backend (dark code editor) ===== -->
-                  <g transform="translate(17,0)">
-                  <rect class="fd-box fd-box--code" x="270" y="26" width="180" height="120" rx="13"/>
-                  <path class="fd-titlebar" d="M270 39 Q270 26 283 26 H437 Q450 26 450 39 V48 H270 Z"/>
-                  <circle class="fd-mac-r" cx="286" cy="37" r="2.7"/>
-                  <circle class="fd-mac-y" cx="295" cy="37" r="2.7"/>
-                  <circle class="fd-mac-g" cx="304" cy="37" r="2.7"/>
-                  <rect class="fd-c-kw"  x="286" y="58" width="42" height="6.5" rx="3"/>
-                  <rect class="fd-c-fn"  x="334" y="58" width="46" height="6.5" rx="3"/>
-                  <rect class="fd-c-kw"  x="300" y="74" width="30" height="6.5" rx="3"/>
-                  <rect class="fd-c-str" x="336" y="74" width="72" height="6.5" rx="3"/>
-                  <rect class="fd-c-var" x="300" y="90" width="98" height="6.5" rx="3"/>
-                  <rect class="fd-c-kw"  x="286" y="106" width="52" height="6.5" rx="3"/>
-                  <rect class="fd-c-num" x="344" y="106" width="64" height="6.5" rx="3"/>
-                  <rect class="fd-c-var" x="300" y="122" width="80" height="6.5" rx="3"/>
-                  <text class="fd-title" x="360" y="166" text-anchor="middle">Backend</text>
-                  <text class="fd-sub" x="360" y="184" text-anchor="middle">build queries</text>
-                  </g>
-
-                  <!-- ===== SQL connection ===== -->
-                  <text class="fd-elabel" x="528" y="70" text-anchor="middle">SQL</text>
-                  <line class="fd-conn" x1="467" y1="86" x2="588" y2="86"/>
-
-                  <!-- ===== PostgreSQL (cylinder) ===== -->
-                  <image href="assets/db_icon.png" x="589" y="32" width="94" height="108"/>
-                  <text class="fd-title" x="636" y="166" text-anchor="middle">Database</text>
-                  <text class="fd-sub" x="636" y="184" text-anchor="middle">fetch customers</text>
-                </g>
-              </svg>
-            </div>
-            
-          </div>
-        </article>
-
-        <!-- StartupLab -->
-        <article class="xp reveal">
-          <div class="xp-side">
-            <img class="xp-logo" src="assets/startuplab_logo.png" alt="StartupLab" />
-            <span class="xp-dates">Summer 2023</span>
-          </div>
-          <div class="xp-body">
-            <div class="xp-top">
-              <h3>Intern — Investment Team</h3>
-              <span class="xp-org">StartupLab — Oslo startup hub &amp; early-stage investor</span>
-            </div>
-            <p>
-              Supported the investment team with go-to-market research, programming and internal tooling —
-              connecting ideas across domains to help evaluate early-stage companies.
-            </p>
-            <ul class="chips small">
-              <li>GTM research</li><li>Data &amp; tooling</li><li>Venture</li>
-            </ul>
-          </div>
-        </article>
-      </div>
+    <section>
+      <h2>Work</h2>
+      <ul class="list small">
+        <li>
+          <span class="meta">Oct 2026 – Present</span>
+          <h3>Research Engineer, Ayfie International</h3>
+          <ul>
+            <li>Work directly with CTO Herman Sjøberg to standardise internal workflows and enable agentic work.</li>
+            <li>Design agent topologies for clients.</li>
+          </ul>
+        </li>
+        <li>
+          <span class="meta">Summer 2026</span>
+          <h3>AI Team Intern, Norges Bank Investment Management</h3>
+          <ul>
+            <li>Testing the SaaSpocalypse.</li>
+            <li>Built internal AI-powered software for portfolio managers and analysts in a group of three.</li>
+          </ul>
+          <p><a href="https://e24.no/boers-og-finans/i/e7k2qg/studentene-lagde-ai-apper-for-oljefondet-helt-science-fiction" target="_blank" rel="noopener">E24</a>, <a href="https://www.kode24.no/artikkel/slo-6000-andre-sokere-konkurransen-er-beinhard/269328" target="_blank" rel="noopener">kode24</a></p>
+        </li>
+        <li>
+          <span class="meta">Summer 2025</span>
+          <h3>Software Engineering Intern, Firi</h3>
+          <p>Built an internal tool for spot-checking customers in a two-person team, owning the Go backend.</p>
+        </li>
+      </ul>
     </section>
 
-    <!-- RESEARCH -->
-    <section class="section" id="research">
-      <header class="section-head reveal">
-        <span class="section-index">02</span>
-        <h2>Research</h2>
-      </header>
-
-      <article class="research-card reveal">
-        <div class="research-text">
-          <p class="research-byline">With <a class="research-author-link" href="https://www.mn.uio.no/math/personer/vit/fredb/" target="_blank" rel="noopener">Fred Espen Benth</a></p>
-          <h3>Constrained Kriging for Commodity Forward Curves</h3>
-          <p>
-            Oil-futures prices (Brent &amp; WTI) are only quoted for a handful of dates — everything
-            in between is thinly traded or missing. This project rebuilds the full, smooth price
-            curve from those sparse, noisy quotes using a method called <em>Kriging</em>.
-          </p>
-          <ul class="chips small">
-            <li>Kriging</li><li>Nelson–Siegel–Svensson</li><li>Python</li>
-          </ul>
-          <a class="gh-link" href="https://github.com/hermanscheele/commodity-pricing-interpolation" target="_blank" rel="noopener">
-            <svg class="gh-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.73.5.5 5.73.5 12a11.5 11.5 0 0 0 7.86 10.92c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.36-3.88-1.36-.53-1.34-1.3-1.7-1.3-1.7-1.06-.72.08-.71.08-.71 1.17.08 1.79 1.2 1.79 1.2 1.04 1.79 2.73 1.27 3.4.97.1-.76.4-1.27.74-1.56-2.56-.29-5.26-1.28-5.26-5.7 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11 11 0 0 1 5.8 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.84 1.19 3.1 0 4.43-2.7 5.4-5.28 5.69.41.36.78 1.05.78 2.12v3.14c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.73 18.27.5 12 .5Z"/></svg>
-            ↗
-          </a>
-        </div>
-        <div class="research-logo">
-          <img class="research-plot" src="assets/kriging_curve.png" alt="Mean kriging curve reconstructed from liquid and illiquid quotes" loading="lazy" />
-        </div>
-      </article>
+    <section>
+      <h2>Research</h2>
+      <ul class="list">
+        <li class="beside">
+          <img src="assets/kriging_plain.png" alt="Mean kriging curve passing through the liquid quotes, with sampled curves spreading out between them" width="995" height="742" />
+          <div>
+          <span class="meta">With <a href="https://www.mn.uio.no/math/personer/vit/fredb/" target="_blank" rel="noopener">Fred Espen Benth</a></span>
+          <h3><a href="https://github.com/hermanscheele/commodity-pricing-interpolation" target="_blank" rel="noopener">Constrained Kriging for Commodity Forward Curves</a></h3>
+          <p>How do you accurately interpolate forward price curves with bid-ask constraints?</p>
+          </div>
+        </li>
+      </ul>
     </section>
 
-    <!-- PROJECTS -->
-    <section class="section" id="projects">
-      <header class="section-head reveal">
-        <span class="section-index">03</span>
-        <h2>Projects</h2>
-      </header>
-
-      <!-- Featured project: Cellular Automata (animated) -->
-      <article class="proj-feature reveal">
-        <div class="proj-feature-media proj-feature-media--gif">
-          <img id="caGif" src="assets/demo_cpp.gif" alt="Cellular automata simulation in C++" width="800" height="800" />
-        </div>
-        <div class="proj-feature-body">
-          <h3>Cellular Automata &amp; Emergent Systems</h3>
-          <p>
-            A C++ playground for cellular automata and emergent systems — from classic life-like
-            2D rules to a real-time <strong>3D automaton</strong>, all rendered natively.
-            Shown here: the 2D simulation running live.
-          </p>
-          <ul class="chips small">
-            <li>C++</li>
-          </ul>
-          <a class="gh-link" href="https://github.com/hermanscheele/cellular_automata_n_others" target="_blank" rel="noopener">
-            <svg class="gh-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.73.5.5 5.73.5 12a11.5 11.5 0 0 0 7.86 10.92c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.36-3.88-1.36-.53-1.34-1.3-1.7-1.3-1.7-1.06-.72.08-.71.08-.71 1.17.08 1.79 1.2 1.79 1.2 1.04 1.79 2.73 1.27 3.4.97.1-.76.4-1.27.74-1.56-2.56-.29-5.26-1.28-5.26-5.7 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11 11 0 0 1 5.8 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.84 1.19 3.1 0 4.43-2.7 5.4-5.28 5.69.41.36.78 1.05.78 2.12v3.14c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.73 18.27.5 12 .5Z"/></svg>
-            ↗
-          </a>
-        </div>
-      </article>
-
-      <!-- Featured project: Gaussian Blur (interactive) -->
-      <article class="proj-feature reveal">
-        <div class="proj-feature-media proj-feature-media--blur">
-          <div class="blur-demo">
-            <canvas id="blurCanvas" width="300" height="400" role="img" aria-label="Photo of Herman, blurred with the selected sigma"></canvas>
-            <div class="blur-side">
-              <canvas id="gaussCanvas" width="240" height="200" role="img" aria-label="3D Gaussian kernel for the selected sigma"></canvas>
-              <p class="blur-sigma">σ = <span id="sigmaVal">2.0</span> px</p>
-              <p class="blur-kernel">kernel <span id="kernelVal">13×13</span></p>
-            </div>
-          </div>
-          <label class="blur-slider">
-            <span>σ</span>
-            <input id="sigmaSlider" type="range" min="0" max="8" step="0.1" value="2" aria-label="Gaussian sigma" />
-          </label>
-          <img id="blurSrc" src="assets/gaussian_me.jpg" alt="" hidden />
-        </div>
-        <div class="proj-feature-body">
-          <h3>Gaussian Blur from Scratch</h3>
-          <p>
-            A Gaussian blur built by hand in Python: sample a 2D Gaussian into a kernel, then replace
-            every pixel with the weighted sum of its neighbours. A parallel version splits the image
-            across processes for a <strong>~5× speed-up</strong> on 12 cores.
-            Drag σ to blur in real time.
-          </p>
-          <ul class="chips small">
-            <li>Python</li><li>NumPy</li><li>multiprocessing</li>
-          </ul>
-          <a class="gh-link" href="https://github.com/hermanscheele/gaussian_blur" target="_blank" rel="noopener">
-            <svg class="gh-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.73.5.5 5.73.5 12a11.5 11.5 0 0 0 7.86 10.92c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.36-3.88-1.36-.53-1.34-1.3-1.7-1.3-1.7-1.06-.72.08-.71.08-.71 1.17.08 1.79 1.2 1.79 1.2 1.04 1.79 2.73 1.27 3.4.97.1-.76.4-1.27.74-1.56-2.56-.29-5.26-1.28-5.26-5.7 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11 11 0 0 1 5.8 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.84 1.19 3.1 0 4.43-2.7 5.4-5.28 5.69.41.36.78 1.05.78 2.12v3.14c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.73 18.27.5 12 .5Z"/></svg>
-            ↗
-          </a>
-        </div>
-      </article>
-
-      <!-- Featured project: Norway Logistics Map -->
-      <article class="proj-feature reveal">
-        <div class="proj-feature-media">
-          <img src="assets/logistic_map.svg" alt="Choropleth map of Norwegian municipalities by order volume" loading="lazy" width="2105" height="2980" />
-        </div>
-        <div class="proj-feature-body">
-          <h3>Logistics Map of Norway</h3>
-          <p>
-            A Python pipeline aggregates raw order spreadsheets by postal code,
-            then renders the results onto an SVG map of Norway. Municipals color-coded by order density.
-          </p>
-          <p class="proj-made-for">Used at <img src="assets/mestergruppen_logo.png" alt="Mestergruppen" class="proj-made-for-logo" /></p>
-          <ul class="chips small">
-            <li>Python</li><li>SVG</li>
-          </ul>
-          <a class="gh-link" href="https://github.com/hermanscheele/Logistic-map-visualization-Norway" target="_blank" rel="noopener">
-            <svg class="gh-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.73.5.5 5.73.5 12a11.5 11.5 0 0 0 7.86 10.92c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.36-3.88-1.36-.53-1.34-1.3-1.7-1.3-1.7-1.06-.72.08-.71.08-.71 1.17.08 1.79 1.2 1.79 1.2 1.04 1.79 2.73 1.27 3.4.97.1-.76.4-1.27.74-1.56-2.56-.29-5.26-1.28-5.26-5.7 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11 11 0 0 1 5.8 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.84 1.19 3.1 0 4.43-2.7 5.4-5.28 5.69.41.36.78 1.05.78 2.12v3.14c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.73 18.27.5 12 .5Z"/></svg>
-            ↗
-          </a>
-        </div>
-      </article>
-
-      <!-- Featured project: Dividend Reconciliation -->
-      <article class="proj-feature reveal">
-        <div class="proj-feature-media">
-          <img src="assets/agent_workflow.png" alt="Multi-agent dividend reconciliation workflow" loading="lazy" width="2025" height="1579" />
-        </div>
-        <div class="proj-feature-body">
-          <h3>Dividend Reconciliation Agent System</h3>
-          <p>
-            A proof-of-concept multi-agent LLM system that automates dividend reconciliation between
-            internal books and external custodians — cutting a manual process from
-            <strong>~60 minutes to ~5 minutes</strong> per run.
-          </p>
-          <ul class="chips small">
-            <li>Python</li><li>OpenAI API</li><li>pandas</li>
-          </ul>
-          <a class="gh-link" href="https://github.com/hermanscheele/Dividend-Reconciliation-Agent-System" target="_blank" rel="noopener">
-            <svg class="gh-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.73.5.5 5.73.5 12a11.5 11.5 0 0 0 7.86 10.92c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.36-3.88-1.36-.53-1.34-1.3-1.7-1.3-1.7-1.06-.72.08-.71.08-.71 1.17.08 1.79 1.2 1.79 1.2 1.04 1.79 2.73 1.27 3.4.97.1-.76.4-1.27.74-1.56-2.56-.29-5.26-1.28-5.26-5.7 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11 11 0 0 1 5.8 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.84 1.19 3.1 0 4.43-2.7 5.4-5.28 5.69.41.36.78 1.05.78 2.12v3.14c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.73 18.27.5 12 .5Z"/></svg>
-            ↗
-          </a>
-        </div>
-      </article>
-
-      <!-- Featured project: Markowitz & Black-Scholes -->
-      <article class="proj-feature reveal">
-        <div class="proj-feature-media proj-feature-media--tall">
-          <img src="assets/efficient_frontier.svg" alt="Efficient frontier with and without Energy, minimum-variance portfolio marked" loading="lazy" width="457" height="357" />
-        </div>
-        <div class="proj-feature-body">
-          <h3>Markowitz &amp; Black–Scholes</h3>
-          <p>
-            Mean-variance portfolio optimization across five sectors: the efficient frontier and the
-            minimum-variance mix, solved in closed form. Plus Black–Scholes option pricing and the
-            implied-volatility smile of real Nvidia calls.
-          </p>
-          <ul class="chips small">
-            <li>Python</li><li>NumPy</li><li>SciPy</li>
-          </ul>
-          <a class="gh-link" href="https://github.com/hermanscheele/markowitz-black-scholes" target="_blank" rel="noopener">
-            <svg class="gh-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.73.5.5 5.73.5 12a11.5 11.5 0 0 0 7.86 10.92c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.36-3.88-1.36-.53-1.34-1.3-1.7-1.3-1.7-1.06-.72.08-.71.08-.71 1.17.08 1.79 1.2 1.79 1.2 1.04 1.79 2.73 1.27 3.4.97.1-.76.4-1.27.74-1.56-2.56-.29-5.26-1.28-5.26-5.7 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11 11 0 0 1 5.8 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.84 1.19 3.1 0 4.43-2.7 5.4-5.28 5.69.41.36.78 1.05.78 2.12v3.14c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.73 18.27.5 12 .5Z"/></svg>
-            ↗
-          </a>
-        </div>
-      </article>
-
-      <!-- Project grid -->
-      <div class="proj-grid">
-        <a class="card card-cta reveal" href="https://github.com/hermanscheele" target="_blank" rel="noopener">
-          <div class="card-top"><h3>And more</h3><span class="card-emoji">↗</span></div>
-        </a>
-      </div>
+    <section>
+      <h2>Projects</h2>
+      <ul class="list small grid">
+        <li>
+          <div class="thumb"><img class="turn" src="assets/demo_cpp.gif" alt="Cellular automata simulation" loading="lazy" width="800" height="800" /></div>
+          <span class="meta">C++</span>
+          <h3><a href="https://github.com/hermanscheele/cellular_automata_n_others" target="_blank" rel="noopener">Cellular Automata</a></h3>
+          <p>Simple rules give emergence to complex systems. Deeply inspired by John Conway and Stephen Wolfram.</p>
+        </li>
+        <li>
+          <div class="thumb"><img class="face" src="assets/gaussian_me.jpg" alt="Greyscale portrait used as the blur test image" loading="lazy" width="300" height="400" /></div>
+          <span class="meta">Python</span>
+          <h3><a href="https://github.com/hermanscheele/gaussian_blur" target="_blank" rel="noopener">Gaussian Blurring</a></h3>
+          <p>How can we use normal distributions as intuition for blurring images?</p>
+        </li>
+        <li>
+          <div class="thumb"><img src="assets/logistic_map.svg" alt="Map of Norway shaded by order volume" loading="lazy" width="2105" height="2980" /></div>
+          <span class="meta">Python</span>
+          <h3><a href="https://github.com/hermanscheele/Logistic-map-visualization-Norway" target="_blank" rel="noopener">Logistics Map of Norway</a></h3>
+          <p>Order density by municipality. Used at Mestergruppen.</p>
+        </li>
+        <li>
+          <div class="thumb"><img src="assets/agent_workflow.png" alt="Diagram of the agent workflow" loading="lazy" width="2025" height="1579" /></div>
+          <span class="meta">Python, OpenAI API</span>
+          <h3><a href="https://github.com/hermanscheele/Dividend-Reconciliation-Agent-System" target="_blank" rel="noopener">Dividend Reconciliation Agent System</a></h3>
+          <p>A multi-agent proof of concept.</p>
+        </li>
+        <li>
+          <div class="thumb"><img src="assets/efficient_frontier.svg" alt="Efficient frontier with and without Energy" loading="lazy" width="457" height="357" /></div>
+          <span class="meta">Python</span>
+          <h3><a href="https://github.com/hermanscheele/markowitz-black-scholes" target="_blank" rel="noopener">Markowitz &amp; Black–Scholes</a></h3>
+          <p>Efficient frontiers of real Nvidia option calls.</p>
+        </li>
+      </ul>
     </section>
 
-    <!-- CONTENT / INFLUENCES -->
-    <section class="section content-sec" id="content">
-      <header class="section-head reveal">
-        <span class="section-index">04</span>
-        <h2>Content that inspires</h2>
-      </header>
-
-      <div class="hscroll reveal" role="list" aria-label="Content that influenced my thinking">
-        <article class="hcard hcard--img" role="listitem">
-          <div class="hcard-media">
-            <img src="assets/boi.jpg" alt="The Beginning of Infinity — David Deutsch" loading="lazy" width="1524" height="2339" />
-          </div>
-          <div class="hcard-body">
-            <span class="hcard-kind">Book</span>
-            <a class="hcard-author" href="https://www.daviddeutsch.org.uk/" target="_blank" rel="noopener">David Deutsch</a>
-          </div>
-        </article>
-        <article class="hcard hcard--img" role="listitem">
-          <div class="hcard-media">
-            <img src="assets/sapiens.jpg" alt="Sapiens — Yuval Noah Harari" loading="lazy" width="790" height="1200" />
-          </div>
-          <div class="hcard-body">
-            <span class="hcard-kind">Book</span>
-            <a class="hcard-author" href="https://www.ynharari.com/" target="_blank" rel="noopener">Yuval Noah Harari</a>
-          </div>
-        </article>
-        <article class="hcard hcard--img" role="listitem">
-          <div class="hcard-media">
-            <img src="assets/fabric-of-reality.jpg" alt="The Fabric of Reality — David Deutsch" loading="lazy" width="1668" height="2560" />
-          </div>
-          <div class="hcard-body">
-            <span class="hcard-kind">Book</span>
-            <a class="hcard-author" href="https://www.daviddeutsch.org.uk/" target="_blank" rel="noopener">David Deutsch</a>
-          </div>
-        </article>
-      </div>
-    </section>
-
-    <!-- CONTACT -->
-    <section class="section contact" id="contact">
-      <div class="contact-inner reveal">
-        <div class="contact-actions">
-          <a class="btn btn-primary btn-lg" href="mailto:herman.scheele00@gmail.com">herman.scheele00@gmail.com</a>
-          <a class="btn btn-ghost btn-lg" href="https://www.linkedin.com/in/herman-scheele-14254622a/" target="_blank" rel="noopener">LinkedIn</a>
-          <a class="btn btn-ghost btn-lg" href="https://github.com/hermanscheele" target="_blank" rel="noopener">GitHub</a>
-        </div>
-      </div>
+    <section>
+      <h2>Books I like</h2>
+      <ul class="list">
+        <li>
+          <span class="meta">David Deutsch</span>
+          <h3><a href="https://www.daviddeutsch.org.uk/" target="_blank" rel="noopener">The Beginning of Infinity</a></h3>
+        </li>
+        <li>
+          <span class="meta">David Deutsch</span>
+          <h3><a href="https://www.daviddeutsch.org.uk/" target="_blank" rel="noopener">The Fabric of Reality</a></h3>
+        </li>
+        <li>
+          <span class="meta">Yuval Noah Harari</span>
+          <h3><a href="https://www.ynharari.com/" target="_blank" rel="noopener">Sapiens</a></h3>
+        </li>
+      </ul>
     </section>
   </main>
-
-  <footer class="footer">
-    <a href="#home">Back to top ↑</a>
-  </footer>
-
-  <script src="script.js"></script>
 </body>
 </html>
